@@ -239,6 +239,17 @@
    "type": "Link"
   },
   {
+   "child": 1,
+   "collapsible": 1,
+   "indent": 0,
+   "keep_closed": 0,
+   "label": "Daily Diary",
+   "link_to": "Daily Diary",
+   "link_type": "DocType",
+   "show_arrow": 0,
+   "type": "Link"
+  },
+  {
    "child": 0,
    "collapsible": 1,
    "icon": "book-open-check",
@@ -693,7 +704,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-11-07 02:47:31.070691",
+ "modified": "2026-12-19 10:00:00.000000",
  "modified_by": "Administrator",
  "module": "Education",
  "name": "Education",
